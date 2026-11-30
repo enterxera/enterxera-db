@@ -378233,7 +378233,7 @@
   "30126": {
     "ex_id": 30126,
     "mal_id": 63856,
-    "anilist_id": null,
+    "anilist_id": 220398,
     "themoviedb_id": null,
     "tvdb_id": null,
     "imdb_id": null,
@@ -409118,6 +409118,72 @@
   "32887": {
     "ex_id": 32887,
     "mal_id": 65559,
+    "anilist_id": null,
+    "themoviedb_id": null,
+    "tvdb_id": null,
+    "imdb_id": null,
+    "animenewsnetwork_id": null,
+    "wikidata_id": null,
+    "official_url": null
+  },
+  "32888": {
+    "ex_id": 32888,
+    "mal_id": 65575,
+    "anilist_id": null,
+    "themoviedb_id": null,
+    "tvdb_id": null,
+    "imdb_id": null,
+    "animenewsnetwork_id": null,
+    "wikidata_id": null,
+    "official_url": null
+  },
+  "32889": {
+    "ex_id": 32889,
+    "mal_id": 65576,
+    "anilist_id": null,
+    "themoviedb_id": null,
+    "tvdb_id": null,
+    "imdb_id": null,
+    "animenewsnetwork_id": null,
+    "wikidata_id": null,
+    "official_url": null
+  },
+  "32890": {
+    "ex_id": 32890,
+    "mal_id": 65584,
+    "anilist_id": 220422,
+    "themoviedb_id": null,
+    "tvdb_id": null,
+    "imdb_id": null,
+    "animenewsnetwork_id": null,
+    "wikidata_id": null,
+    "official_url": null
+  },
+  "32891": {
+    "ex_id": 32891,
+    "mal_id": 65589,
+    "anilist_id": null,
+    "themoviedb_id": null,
+    "tvdb_id": null,
+    "imdb_id": null,
+    "animenewsnetwork_id": null,
+    "wikidata_id": null,
+    "official_url": null
+  },
+  "32892": {
+    "ex_id": 32892,
+    "mal_id": 65590,
+    "anilist_id": null,
+    "themoviedb_id": null,
+    "tvdb_id": null,
+    "imdb_id": null,
+    "animenewsnetwork_id": null,
+    "wikidata_id": null,
+    "official_url": null
+  },
+  "32893": {
+    "ex_id": 32893,
+    "mal_id": 65591,
     "anilist_id": null,
     "themoviedb_id": null,
     "tvdb_id": null,
