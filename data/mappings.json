@@ -341842,7 +341842,9 @@
     "ex_id": 27030,
     "mal_id": 59266,
     "anilist_id": 179294,
-    "themoviedb_id": null,
+    "themoviedb_id": {
+      "tv": 324613
+    },
     "tvdb_id": 452090,
     "imdb_id": [
       "tt52447452"
