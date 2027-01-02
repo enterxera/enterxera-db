@@ -7166,7 +7166,7 @@
       "tt1032831"
     ],
     "animenewsnetwork_id": 1317,
-    "wikidata_id": null,
+    "wikidata_id": "Q1321796",
     "official_url": null
   },
   "470": {
@@ -7338,7 +7338,7 @@
       "tt0097814"
     ],
     "animenewsnetwork_id": 595,
-    "wikidata_id": null,
+    "wikidata_id": "Q1768944",
     "official_url": null
   },
   "481": {
@@ -7355,8 +7355,8 @@
       "tt0092067"
     ],
     "animenewsnetwork_id": 481,
-    "wikidata_id": null,
-    "official_url": null
+    "wikidata_id": "Q498577",
+    "official_url": "https://www.ghibli.jp/works/laputa/"
   },
   "482": {
     "ex_id": 482,
@@ -7404,8 +7404,8 @@
       "tt0434693"
     ],
     "animenewsnetwork_id": 3711,
-    "wikidata_id": null,
-    "official_url": null
+    "wikidata_id": "Q582630",
+    "official_url": "https://www.keroro.com"
   },
   "485": {
     "ex_id": 485,
@@ -7419,7 +7419,7 @@
       "tt0878036"
     ],
     "animenewsnetwork_id": 5957,
-    "wikidata_id": null,
+    "wikidata_id": "Q106552626",
     "official_url": null
   },
   "486": {
@@ -7434,8 +7434,8 @@
       "tt0159890"
     ],
     "animenewsnetwork_id": 1450,
-    "wikidata_id": null,
-    "official_url": null
+    "wikidata_id": "Q1197198",
+    "official_url": "http://ashipro.jp/tv_series/w009.html"
   },
   "487": {
     "ex_id": 487,
@@ -7482,8 +7482,8 @@
       "tt4415288"
     ],
     "animenewsnetwork_id": 2289,
-    "wikidata_id": null,
-    "official_url": null
+    "wikidata_id": "Q275953",
+    "official_url": "https://kc.kodansha.co.jp/title?code=1000000200"
   },
   "490": {
     "ex_id": 490,
@@ -21794,7 +21794,7 @@
     "themoviedb_id": {
       "tv": 22924
     },
-    "tvdb_id": null,
+    "tvdb_id": 300269,
     "imdb_id": [
       "tt2968732"
     ],
@@ -82941,7 +82941,7 @@
     "themoviedb_id": {
       "tv": 198073
     },
-    "tvdb_id": null,
+    "tvdb_id": 486981,
     "imdb_id": [
       "tt3541530"
     ],
@@ -115880,7 +115880,9 @@
       "tv": 53715
     },
     "tvdb_id": 259638,
-    "imdb_id": null,
+    "imdb_id": [
+      "tt7062928"
+    ],
     "animenewsnetwork_id": 15732,
     "wikidata_id": null,
     "official_url": null
@@ -126076,7 +126078,7 @@
     "mal_id": 24121,
     "anilist_id": 110453,
     "themoviedb_id": null,
-    "tvdb_id": null,
+    "tvdb_id": 362231,
     "imdb_id": [
       "tt2319361"
     ],
@@ -358608,7 +358610,7 @@
     "mal_id": 61282,
     "anilist_id": 188546,
     "themoviedb_id": null,
-    "tvdb_id": null,
+    "tvdb_id": 473179,
     "imdb_id": null,
     "animenewsnetwork_id": 35281,
     "wikidata_id": null,
@@ -358942,7 +358944,7 @@
     "mal_id": 61324,
     "anilist_id": 189121,
     "themoviedb_id": null,
-    "tvdb_id": null,
+    "tvdb_id": 486195,
     "imdb_id": [
       "tt50018454"
     ],
@@ -370845,7 +370847,7 @@
     "mal_id": 62857,
     "anilist_id": 201140,
     "themoviedb_id": null,
-    "tvdb_id": null,
+    "tvdb_id": 486920,
     "imdb_id": null,
     "animenewsnetwork_id": 37942,
     "wikidata_id": null,
@@ -376623,7 +376625,9 @@
     "anilist_id": 208609,
     "themoviedb_id": null,
     "tvdb_id": 474938,
-    "imdb_id": null,
+    "imdb_id": [
+      "tt48833276"
+    ],
     "animenewsnetwork_id": 38610,
     "wikidata_id": null,
     "official_url": null
@@ -377397,7 +377401,7 @@
     "mal_id": 63706,
     "anilist_id": 209224,
     "themoviedb_id": null,
-    "tvdb_id": null,
+    "tvdb_id": 475305,
     "imdb_id": [
       "tt48279319"
     ],
@@ -377563,7 +377567,9 @@
       "tv": 316521
     },
     "tvdb_id": 475407,
-    "imdb_id": null,
+    "imdb_id": [
+      "tt48277224"
+    ],
     "animenewsnetwork_id": 38677,
     "wikidata_id": null,
     "official_url": null
@@ -378491,7 +378497,9 @@
     "anilist_id": 210157,
     "themoviedb_id": null,
     "tvdb_id": 457640,
-    "imdb_id": null,
+    "imdb_id": [
+      "tt41420609"
+    ],
     "animenewsnetwork_id": 38861,
     "wikidata_id": null,
     "official_url": null
@@ -384076,7 +384084,9 @@
     "anilist_id": 214055,
     "themoviedb_id": null,
     "tvdb_id": 480189,
-    "imdb_id": null,
+    "imdb_id": [
+      "tt51097502"
+    ],
     "animenewsnetwork_id": 40341,
     "wikidata_id": null,
     "official_url": null
@@ -384427,7 +384437,9 @@
     "anilist_id": 214368,
     "themoviedb_id": null,
     "tvdb_id": 480597,
-    "imdb_id": null,
+    "imdb_id": [
+      "tt52456269"
+    ],
     "animenewsnetwork_id": 40365,
     "wikidata_id": null,
     "official_url": null
@@ -384464,7 +384476,9 @@
       "tv": 329546
     },
     "tvdb_id": 480612,
-    "imdb_id": null,
+    "imdb_id": [
+      "tt48488469"
+    ],
     "animenewsnetwork_id": 40368,
     "wikidata_id": null,
     "official_url": null
@@ -385006,7 +385020,7 @@
     "mal_id": 64731,
     "anilist_id": 214725,
     "themoviedb_id": null,
-    "tvdb_id": null,
+    "tvdb_id": 486438,
     "imdb_id": [
       "tt53529048"
     ],
@@ -386267,7 +386281,7 @@
     "mal_id": 64906,
     "anilist_id": 216404,
     "themoviedb_id": null,
-    "tvdb_id": null,
+    "tvdb_id": 486197,
     "imdb_id": null,
     "animenewsnetwork_id": 40504,
     "wikidata_id": null,
@@ -388333,9 +388347,13 @@
     "ex_id": 30987,
     "mal_id": 65180,
     "anilist_id": 218216,
-    "themoviedb_id": null,
+    "themoviedb_id": {
+      "tv": 338251
+    },
     "tvdb_id": 483724,
-    "imdb_id": null,
+    "imdb_id": [
+      "tt48967774"
+    ],
     "animenewsnetwork_id": 40655,
     "wikidata_id": null,
     "official_url": null
@@ -389186,9 +389204,13 @@
     "ex_id": 31064,
     "mal_id": 65300,
     "anilist_id": 219265,
-    "themoviedb_id": null,
-    "tvdb_id": null,
-    "imdb_id": null,
+    "themoviedb_id": {
+      "tv": 341023
+    },
+    "tvdb_id": 484794,
+    "imdb_id": [
+      "tt50903662"
+    ],
     "animenewsnetwork_id": 40787,
     "wikidata_id": null,
     "official_url": null
@@ -409627,7 +409649,11 @@
     "ex_id": 32899,
     "mal_id": 65603,
     "anilist_id": 220599,
-    "themoviedb_id": null,
+    "themoviedb_id": {
+      "movie": [
+        1828176
+      ]
+    },
     "tvdb_id": null,
     "imdb_id": [
       "tt53331930"
@@ -410026,7 +410052,7 @@
     "mal_id": 65548,
     "anilist_id": 220286,
     "themoviedb_id": null,
-    "tvdb_id": null,
+    "tvdb_id": 485696,
     "imdb_id": [
       "tt52446937"
     ],
@@ -410259,7 +410285,7 @@
     "mal_id": 65613,
     "anilist_id": 220558,
     "themoviedb_id": null,
-    "tvdb_id": null,
+    "tvdb_id": 486719,
     "imdb_id": [
       "tt52991603"
     ],
@@ -410745,7 +410771,7 @@
     "mal_id": 65680,
     "anilist_id": 220827,
     "themoviedb_id": null,
-    "tvdb_id": null,
+    "tvdb_id": 486244,
     "imdb_id": [
       "tt53332146"
     ],
@@ -410955,8 +410981,10 @@
     "ex_id": 33019,
     "mal_id": 65712,
     "anilist_id": 220957,
-    "themoviedb_id": null,
-    "tvdb_id": null,
+    "themoviedb_id": {
+      "tv": 345543
+    },
+    "tvdb_id": 486346,
     "imdb_id": null,
     "animenewsnetwork_id": 41701,
     "wikidata_id": null,
