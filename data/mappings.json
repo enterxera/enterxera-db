@@ -6898,8 +6898,8 @@
       "tt0247902"
     ],
     "animenewsnetwork_id": 5074,
-    "wikidata_id": null,
-    "official_url": null
+    "wikidata_id": "Q192015",
+    "official_url": "http://www.konami.jp/yugioh/"
   },
   "453": {
     "ex_id": 453,
@@ -6928,7 +6928,7 @@
       "tt0872306"
     ],
     "animenewsnetwork_id": 4079,
-    "wikidata_id": null,
+    "wikidata_id": "Q3812229",
     "official_url": null
   },
   "455": {
@@ -7276,7 +7276,7 @@
       "tt0318895"
     ],
     "animenewsnetwork_id": 793,
-    "wikidata_id": null,
+    "wikidata_id": "Q5646440",
     "official_url": null
   },
   "477": {
@@ -7389,7 +7389,7 @@
       "tt0271446"
     ],
     "animenewsnetwork_id": 482,
-    "wikidata_id": null,
+    "wikidata_id": "Q32354",
     "official_url": null
   },
   "484": {
@@ -7499,8 +7499,8 @@
       "tt0293416"
     ],
     "animenewsnetwork_id": 176,
-    "wikidata_id": null,
-    "official_url": null
+    "wikidata_id": "Q2333358",
+    "official_url": "https://www.metropolis-records.com/"
   },
   "491": {
     "ex_id": 491,
@@ -7516,8 +7516,8 @@
       "tt0096283"
     ],
     "animenewsnetwork_id": 534,
-    "wikidata_id": null,
-    "official_url": null
+    "wikidata_id": "Q39571",
+    "official_url": "http://movies.disney.com/my-neighbor-totoro"
   },
   "492": {
     "ex_id": 492,
@@ -7557,7 +7557,7 @@
       "tt0256569"
     ],
     "animenewsnetwork_id": 195,
-    "wikidata_id": null,
+    "wikidata_id": "Q571579",
     "official_url": null
   },
   "495": {
@@ -7572,8 +7572,8 @@
       "tt0168366"
     ],
     "animenewsnetwork_id": 270,
-    "wikidata_id": null,
-    "official_url": null
+    "wikidata_id": "Q864",
+    "official_url": "http://www.pokemon.com/fr/"
   },
   "496": {
     "ex_id": 496,
@@ -7591,8 +7591,8 @@
       "tt0210232"
     ],
     "animenewsnetwork_id": 196,
-    "wikidata_id": null,
-    "official_url": null
+    "wikidata_id": "Q834799",
+    "official_url": "http://pokemonthemovie.warnerbros.com/"
   },
   "497": {
     "ex_id": 497,
@@ -7606,7 +7606,7 @@
       "tt0373605"
     ],
     "animenewsnetwork_id": 914,
-    "wikidata_id": null,
+    "wikidata_id": "Q95035",
     "official_url": null
   },
   "498": {
@@ -7621,7 +7621,7 @@
       "tt0103369"
     ],
     "animenewsnetwork_id": 363,
-    "wikidata_id": null,
+    "wikidata_id": "Q3944960",
     "official_url": null
   },
   "499": {
@@ -7654,7 +7654,7 @@
       "tt0103369"
     ],
     "animenewsnetwork_id": 80,
-    "wikidata_id": null,
+    "wikidata_id": "Q17563018",
     "official_url": null
   },
   "501": {
@@ -377824,7 +377824,7 @@
   "30068": {
     "ex_id": 30068,
     "mal_id": 63762,
-    "anilist_id": null,
+    "anilist_id": 221989,
     "themoviedb_id": null,
     "tvdb_id": null,
     "imdb_id": null,
@@ -387302,11 +387302,11 @@
   "30893": {
     "ex_id": 30893,
     "mal_id": 65047,
-    "anilist_id": null,
+    "anilist_id": 217232,
     "themoviedb_id": null,
     "tvdb_id": null,
     "imdb_id": null,
-    "animenewsnetwork_id": 40570,
+    "animenewsnetwork_id": null,
     "wikidata_id": null,
     "official_url": null
   },
@@ -387517,7 +387517,7 @@
   "30912": {
     "ex_id": 30912,
     "mal_id": 65078,
-    "anilist_id": null,
+    "anilist_id": 217433,
     "themoviedb_id": null,
     "tvdb_id": null,
     "imdb_id": null,
@@ -412577,6 +412577,94 @@
   "33164": {
     "ex_id": 33164,
     "mal_id": 66020,
+    "anilist_id": null,
+    "themoviedb_id": null,
+    "tvdb_id": null,
+    "imdb_id": null,
+    "animenewsnetwork_id": null,
+    "wikidata_id": null,
+    "official_url": null
+  },
+  "33165": {
+    "ex_id": 33165,
+    "mal_id": 66008,
+    "anilist_id": null,
+    "themoviedb_id": null,
+    "tvdb_id": null,
+    "imdb_id": null,
+    "animenewsnetwork_id": null,
+    "wikidata_id": null,
+    "official_url": null
+  },
+  "33166": {
+    "ex_id": 33166,
+    "mal_id": 66021,
+    "anilist_id": null,
+    "themoviedb_id": null,
+    "tvdb_id": null,
+    "imdb_id": null,
+    "animenewsnetwork_id": null,
+    "wikidata_id": null,
+    "official_url": null
+  },
+  "33167": {
+    "ex_id": 33167,
+    "mal_id": 66022,
+    "anilist_id": null,
+    "themoviedb_id": null,
+    "tvdb_id": null,
+    "imdb_id": null,
+    "animenewsnetwork_id": null,
+    "wikidata_id": null,
+    "official_url": null
+  },
+  "33168": {
+    "ex_id": 33168,
+    "mal_id": 66023,
+    "anilist_id": null,
+    "themoviedb_id": null,
+    "tvdb_id": null,
+    "imdb_id": null,
+    "animenewsnetwork_id": null,
+    "wikidata_id": null,
+    "official_url": null
+  },
+  "33169": {
+    "ex_id": 33169,
+    "mal_id": 66025,
+    "anilist_id": null,
+    "themoviedb_id": null,
+    "tvdb_id": null,
+    "imdb_id": null,
+    "animenewsnetwork_id": null,
+    "wikidata_id": null,
+    "official_url": null
+  },
+  "33170": {
+    "ex_id": 33170,
+    "mal_id": 66030,
+    "anilist_id": null,
+    "themoviedb_id": null,
+    "tvdb_id": null,
+    "imdb_id": null,
+    "animenewsnetwork_id": null,
+    "wikidata_id": null,
+    "official_url": null
+  },
+  "33171": {
+    "ex_id": 33171,
+    "mal_id": 66031,
+    "anilist_id": null,
+    "themoviedb_id": null,
+    "tvdb_id": null,
+    "imdb_id": null,
+    "animenewsnetwork_id": null,
+    "wikidata_id": null,
+    "official_url": null
+  },
+  "33172": {
+    "ex_id": 33172,
+    "mal_id": 66041,
     "anilist_id": null,
     "themoviedb_id": null,
     "tvdb_id": null,
